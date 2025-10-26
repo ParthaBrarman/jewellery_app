@@ -1,0 +1,30 @@
+.hamburger {
+    top: 50%;
+    transform: translateY(-50%);
+}
+.country_app,
+.header_icons .btn {
+    display: none;
+}
+
+@media only screen and (max-width: 1280px){
+    .header_search {
+        max-width: 300px;
+        margin-right: 15px;
+    }
+    .header_icons{
+        gap: 15px;
+    }
+    .header_icons .btn {
+        font-size: .8rem;
+        min-width: auto;
+        padding: 5px 10px;
+    }
+}
+
+@media only screen and (min-width: 750px){
+    .country_app,
+    .header_icons .btn {
+        display: flex;
+    }
+}
